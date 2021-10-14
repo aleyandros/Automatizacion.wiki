@@ -15,9 +15,11 @@
 
 ## Captura de funcionamiento
 ![Simulador](https://drive.google.com/file/d/1s_pnJEV0BHC_ZhpVCmV-SblX-TXoSZdz/view?usp=sharing)
+[Imagen 1](https://drive.google.com/file/d/1s_pnJEV0BHC_ZhpVCmV-SblX-TXoSZdz/view?usp=sharing)
 
 ## Desarrollo y análisis
 ![Análisis](https://drive.google.com/file/d/1Iw00UzHFB4BFcsw6w5IQ5tzY5ED3Yw7V/view?usp=sharing)
+![https://drive.google.com/file/d/1Iw00UzHFB4BFcsw6w5IQ5tzY5ED3Yw7V/view?usp=sharing](Imagen 2)
 ### En la gráfica se puede observar la cantidad de señales que un dispositivo IOT puede generar mediante alguna acción programada. En estas se puede inferir que la cantidad de indicaciones a un centro mayor puede ser implementadas a alta velocidad, generando así más de 100 instrucciones en menos de 30 minutos. 
 
 ## Conclusiones
