@@ -14,7 +14,7 @@
 ### 4. Se ingresó al apartado de información general y se modificó el tiempo para mostrar los mensajes usados hoy.
 
 ## Captura de funcionamiento
-![Simulador](https://ibb.co/fYpdPXz)
+![Simulador](https://drive.google.com/file/d/1s_pnJEV0BHC_ZhpVCmV-SblX-TXoSZdz/view?usp=sharing)
 
 ## Desarrollo y análisis
 ![Análisis](https://drive.google.com/file/d/1Iw00UzHFB4BFcsw6w5IQ5tzY5ED3Yw7V/view?usp=sharing)
