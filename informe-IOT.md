@@ -15,6 +15,7 @@
 
 ## Captura de funcionamiento
 ![Simulador](https://drive.google.com/file/d/1s_pnJEV0BHC_ZhpVCmV-SblX-TXoSZdz/view?usp=sharing)
+![](https://imgcy.trivago.com/f_auto,q_auto/hardcodedimages/logo_fb.png)
 
 ## Desarrollo y análisis
 ![Análisis](https://drive.google.com/file/d/1Iw00UzHFB4BFcsw6w5IQ5tzY5ED3Yw7V/view?usp=sharing)
